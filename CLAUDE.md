@@ -40,7 +40,7 @@ Note: the QWEN.md in this repo predates a refactor and incorrectly says retrieva
 
 The three palette categories are distinguished only by how their vectors are named, and several functions depend on this:
 
-- **Sequential/gradient** (e.g. `Azure`, `Crimson`, `FlexokiBlue`): names are weight strings like `"50"`, `"100"` … `"800"`.
+- **Sequential/gradient** (e.g. `Azure`, `Crimson`, `Blue`): names are weight strings like `"50"`, `"100"` … `"800"`.
 - **Categorical** (e.g. `CBsafe1`, `Avedon`, `Benedict`): names are index strings `"1"`, `"2"`, …
 - **Diverging** (e.g. `AzureCrimson`, `EmeraldTangerine`): **unnamed** vectors, built as two gradients with `"#FFFFFF"` in the middle.
 

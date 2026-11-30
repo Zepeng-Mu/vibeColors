@@ -4,6 +4,17 @@ test_that("list_vibe_palettes returns palette names", {
   expect_type(list_vibe_palettes(), "character")
 })
 
+test_that("Flexoki palettes use short color names", {
+  flexoki_names <- c(
+    "Base", "Red", "Orange", "Yellow", "Green",
+    "Cyan", "Blue", "Purple", "Magenta"
+  )
+
+  expect_true(all(flexoki_names %in% list_vibe_palettes()))
+  expect_false(any(grepl("^Flexoki", list_vibe_palettes())))
+  expect_identical(vibe_color("Red50"), vibe_palette("Red")[1])
+})
+
 test_that("vibe_palette errors on non-existent palette", {
   expect_error(
     vibe_palette("nonexistent_palette"),

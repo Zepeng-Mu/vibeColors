@@ -54,6 +54,22 @@ These palettes are ideal for continuous data, showing ordered numeric values fro
 | Sunshine | Bright yellows | 50-700 |
 | Tangerine | Warm oranges | 50-700 |
 
+### Flexoki Palettes
+
+These palettes are sourced from [Flexoki](https://stephango.com/flexoki) by Steph Ango.
+
+| Palette | Colors | Shades |
+|---------|--------|--------|
+| Base | Neutral | 50-800 |
+| Red | Red | 50-800 |
+| Orange | Orange | 50-800 |
+| Yellow | Yellow | 50-800 |
+| Green | Green | 50-800 |
+| Cyan | Cyan | 50-800 |
+| Blue | Blue | 50-800 |
+| Purple | Purple | 50-800 |
+| Magenta | Magenta | 50-800 |
+
 ### Diverging Palettes
 
 These palettes are ideal for data with a meaningful central value, showing divergence in two directions.
@@ -178,6 +194,24 @@ view_vibe_palettes()
 
 ![](colors.png)
 
+## Breaking Changes
+
+Flexoki palette names have been shortened. Replace the former names with:
+
+| Former name | New name |
+|-------------|----------|
+| FlexokiBase | Base |
+| FlexokiRed | Red |
+| FlexokiOrange | Orange |
+| FlexokiYellow | Yellow |
+| FlexokiGreen | Green |
+| FlexokiCyan | Cyan |
+| FlexokiBlue | Blue |
+| FlexokiPurple | Purple |
+| FlexokiMagenta | Magenta |
+
+The former names are no longer accepted by palette functions and scales.
+
 ## License
 
 This package is licensed under the [MIT License](LICENSE).
@@ -185,7 +219,6 @@ This package is licensed under the [MIT License](LICENSE).
 ## Acknowledgements
 
 Some color palettes in this package are inspired by or adapted from [MoMAColors](https://github.com/BlakeRMills/MoMAColors).
-The Flexoki palettes are sourced from [Flexoki](https://stephango.com/flexoki) by Steph Ango.
 
 ---
 

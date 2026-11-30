@@ -187,7 +187,7 @@ vibe_palettes <- list(
     "13" = "#A70038" # Burgundy
   ),
   # Flexoki palettes
-  FlexokiBase = c(
+  Base = c(
     "50" = "#F2F0E5",
     "100" = "#E6E4D9",
     "150" = "#DAD8CE",
@@ -199,7 +199,7 @@ vibe_palettes <- list(
     "700" = "#575653",
     "800" = "#403E3C"
   ),
-  FlexokiRed = c(
+  Red = c(
     "50" = "#FFE1D5",
     "100" = "#FFCABB",
     "150" = "#FDB2A2",
@@ -211,7 +211,7 @@ vibe_palettes <- list(
     "700" = "#942822",
     "800" = "#6C201C"
   ),
-  FlexokiOrange = c(
+  Orange = c(
     "50" = "#FFE7CE",
     "100" = "#FED3AF",
     "150" = "#FCC192",
@@ -223,7 +223,7 @@ vibe_palettes <- list(
     "700" = "#9D4310",
     "800" = "#71320D"
   ),
-  FlexokiYellow = c(
+  Yellow = c(
     "50" = "#FAEEC6",
     "100" = "#F6E2A0",
     "150" = "#F1D67E",
@@ -235,7 +235,7 @@ vibe_palettes <- list(
     "700" = "#8E6B01",
     "800" = "#664D01"
   ),
-  FlexokiGreen = c(
+  Green = c(
     "50" = "#EDEECF",
     "100" = "#DDE2B2",
     "150" = "#CDD597",
@@ -247,7 +247,7 @@ vibe_palettes <- list(
     "700" = "#536907",
     "800" = "#3D4C07"
   ),
-  FlexokiCyan = c(
+  Cyan = c(
     "50" = "#DDF1E4",
     "100" = "#BFE8D9",
     "150" = "#A2DECE",
@@ -259,7 +259,7 @@ vibe_palettes <- list(
     "700" = "#1C6C66",
     "800" = "#164F4A"
   ),
-  FlexokiBlue = c(
+  Blue = c(
     "50" = "#E1ECEB",
     "100" = "#C6DDE8",
     "150" = "#ABCFE2",
@@ -271,7 +271,7 @@ vibe_palettes <- list(
     "700" = "#1A4F8C",
     "800" = "#163B66"
   ),
-  FlexokiPurple = c(
+  Purple = c(
     "50" = "#F0EAEC",
     "100" = "#E2D9E9",
     "150" = "#D3CAE6",
@@ -283,7 +283,7 @@ vibe_palettes <- list(
     "700" = "#4F3685",
     "800" = "#3C2A62"
   ),
-  FlexokiMagenta = c(
+  Magenta = c(
     "50" = "#FEE4E5",
     "100" = "#FCCFDA",
     "150" = "#F9B9CF",
