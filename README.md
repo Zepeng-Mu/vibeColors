@@ -185,6 +185,7 @@ This package is licensed under the [MIT License](LICENSE).
 ## Acknowledgements
 
 Some color palettes in this package are inspired by or adapted from [MoMAColors](https://github.com/BlakeRMills/MoMAColors).
+The Flexoki palettes are sourced from [Flexoki](https://stephango.com/flexoki) by Steph Ango.
 
 ---
 
